@@ -1,2 +1,3 @@
 Welcome to the space wiki!
-[Global Context State Spec|contextGlobalState]
+
+[[Global Context State Spec|contextGlobalState]]
