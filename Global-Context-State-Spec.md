@@ -4,8 +4,8 @@ This information should be displayed in the Freebase UI
 
 # Bluemix (Server)
 + game
-+ rescuer  
-    device
++ rescuer
+    + device
 
 # Rescuer
 + rescuer
