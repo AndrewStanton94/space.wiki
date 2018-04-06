@@ -44,4 +44,8 @@ Move them to a more structured location where possible
 	moveTo:	// Atribute to be used for payload restoration
 
 	imgClasses:	// For the current image. Protects from overwriting. Client uses progress object to retrieve data
+
+	result: Incomplete | Complete | Don't match | Progression	// Of Class validation
+
+	transcription
 }
