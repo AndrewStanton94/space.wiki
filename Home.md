@@ -1,6 +1,6 @@
 Welcome to the space wiki!
 
 [[dataRequirements]]
-[[functionLists]]
+[[functionList]]
 [[endPoints]]
 [[codeStructure]]
